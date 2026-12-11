@@ -1,4 +1,4 @@
-FROM docker.io/tootsuite/mastodon:v5.0.0
+FROM docker.io/tootsuite/mastodon:v5.0.1
 
 USER root
 
